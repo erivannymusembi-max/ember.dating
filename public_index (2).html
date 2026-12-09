@@ -1,0 +1,161 @@
+
+
+<header>
+  <div class="wrap nav">
+    <a class="mark" href="#top"><i>🔥</i>ember</a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#why">Why Ember</a>
+      <a href="#loved">Reviews</a>
+    </nav>
+    <div class="push"></div>
+    <button class="ghost" data-open="">Log in</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <span class="pill"><span class="dot"></span>Connect once. Stop starting over.</span>
+      <h1>Dating that actually <em>goes somewhere</em>.</h1>
+      <p class="sub">Ember plugs into the app you already use. Your matches, chats and preferences come with you — so you spend your time on dates, not on swiping.</p>
+      <button class="cta" data-open="">Continue with Tinder →</button>
+      <p class="under">Free to connect. No new password to remember.</p>
+      <div class="faces">
+        <div>
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
+          <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="">
+        </div>
+        <span><b>12,480</b> joined this week</span>
+      </div>
+    </div>
+
+    <div class="phone">
+      <div class="screen">
+        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="">
+        <span class="stamp">Imported from Tinder</span>
+        <div class="badge"><b></b> 94% match</div>
+        <div class="meta">
+          <strong>Sofia, 27</strong>
+          <span>2 km away · Architect · 6 mutual interests</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><b>4.8★</b> App Store</div>
+      <div><b>1.2M</b> accounts connected</div>
+      <div><b>3×</b> more first dates</div>
+      <div><b>48h</b> average time to match</div>
+    </div>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">How it works</p>
+        <h2>Three minutes, then you're done</h2>
+        <p>Ember reads your existing profile so you never rebuild it from scratch.</p>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="n">1</div><h3>Log in with Tinder</h3><p>Use the email and password you already have. Takes about ten seconds.</p></div>
+        <div class="card"><div class="n">2</div><h3>We import your profile</h3><p>Photos, bio, interests and distance preferences carry straight over.</p></div>
+        <div class="card"><div class="n">3</div><h3>Start meeting people</h3><p>Ember surfaces matches who are actually free this week, not just nearby.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">Why Ember</p>
+        <h2>Built for people who are tired of the carousel</h2>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="n">✓</div><h3>Verified humans only</h3><p>Every account is checked against a live dating profile before it goes live.</p></div>
+        <div class="card"><div class="n">✓</div><h3>Calendar-aware</h3><p>Tell us when you're free once. We only suggest people who can actually meet then.</p></div>
+        <div class="card"><div class="n">✓</div><h3>No ghosting score</h3><p>Reply rates are public. People who vanish get ranked down automatically.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quotes" id="loved">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">Reviews</p>
+        <h2>People are into it</h2>
+      </div>
+      <div class="q">
+        <blockquote><p>"Imported my profile in about a minute and had two dates booked by Friday. Never opening the old app again."</p><footer><img src="https://randomuser.me/api/portraits/women/33.jpg" alt=""><span><b>Mara, 29</b>Berlin</span></footer></blockquote>
+        <blockquote><p>"The calendar thing is the whole point. Everyone I match with is actually free when I am."</p><footer><img src="https://randomuser.me/api/portraits/men/54.jpg" alt=""><span><b>Dev, 31</b>Manchester</span></footer></blockquote>
+        <blockquote><p>"Took three minutes to set up. Better matches in a week than a year of swiping."</p><footer><img src="https://randomuser.me/api/portraits/women/57.jpg" alt=""><span><b>Nina, 26</b>Austin</span></footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>Bring your matches with you.</h2>
+      <button class="cta" data-open="">Continue with Tinder →</button>
+      <p class="under">Free · No card required</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Ember Dating Ltd.</span>
+    <span>Privacy · Terms · Safety · Support</span>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Log in">
+    <button class="close" aria-label="Close">×</button>
+    <div class="tbrand"><i>🔥</i>tinder</div>
+    <p class="tlead">Log in with your Tinder account to connect it to Ember.</p>
+
+    <div class="step on" id="s-email">
+      <label for="i-email">Email</label>
+      <input id="i-email" type="email" autocomplete="email" inputmode="email">
+      <div class="err" id="e-email"></div>
+      <button class="go" data-go="email">Continue</button>
+      <p class="alt">Log in with <a href="#">phone number</a></p>
+    </div>
+
+    <div class="step" id="s-password">
+      <label for="i-password">Password</label>
+      <input id="i-password" type="password" autocomplete="current-password">
+      <div class="err" id="e-password"></div>
+      <button class="go" data-go="password">Log in</button>
+      <p class="alt"><a href="#">Forgot password?</a></p>
+    </div>
+
+    <div class="step" id="s-code">
+      <label for="i-code">Verification code</label>
+      <input id="i-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+      <div class="err" id="e-code"></div>
+      <button class="go" data-go="code">Verify</button>
+      <p class="alt">We emailed a code. It expires shortly.</p>
+    </div>
+
+    <div class="step" id="s-wait">
+      <div class="spin"></div>
+      <div class="wait">Checking your details…</div>
+    </div>
+
+    <div class="step" id="s-done">
+      <div class="tick">✓</div>
+      <div class="wait">Connected. Taking you to Ember…</div>
+    </div>
+
+    <p class="fine">Ember never posts or messages on your behalf.</p>
+  </div>
+</div>
+
+
+
